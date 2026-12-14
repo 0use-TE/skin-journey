@@ -1,0 +1,10 @@
+{
+  "name": "skin-journey",
+  "version": "1.0.0",
+  "description": "一个程序员的护肤心路历程，以及每样产品背后的科学",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

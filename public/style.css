@@ -52,6 +52,12 @@ a { color: var(--link); }
   margin-top: 12px;
 }
 
+.closing {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
 .photo {
   max-width: 260px;
   margin: 20px auto 8px;
